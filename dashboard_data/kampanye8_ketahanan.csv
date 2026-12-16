@@ -1,0 +1,6 @@
+Skenario,Metode,n penerima,n bukan penerima,Estimasi selisih (%),Batas bawah 95% (%),Batas atas 95% (%),p-value,Kesimpulan
+"A. Semua rumah tangga, perubahan dalam %",Mann-Whitney U (median % perubahan),1063,1111,5.989809070242578,,,0.010523287137942738,Penerima naik lebih besar
+B. Disamakan belanja sebelum kampanye,ANCOVA (disamakan belanja awal),1060,964,34.79952033604425,23.614907387772615,46.996111284754214,1.4079945456604277e-11,Penerima naik lebih besar
+C. Tanpa penerima kampanye lain,Mann-Whitney U (median % perubahan),478,953,9.64148043186278,,,0.006082163916295607,Penerima naik lebih besar
+D. Uji plasebo (sebelum kampanye dimulai),ANCOVA (disamakan belanja awal),1060,964,31.04456899972733,21.732273488622003,41.06923802691799,6.536476917922266e-13,Selisih SUDAH ADA sebelum kampanye
+E. Efek bersih kampanye (B - D),Selisih ganda + bootstrap 1.000x,1060,964,2.865400195505065,-8.426149348600445,16.22109092218133,0.293,Tidak terbukti menaikkan belanja

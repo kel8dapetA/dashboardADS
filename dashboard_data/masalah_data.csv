@@ -1,0 +1,11 @@
+Masalah,Penanganan,Jumlah
+Data transaksi hanya Jan–Jun 2017 (deskripsi: 1 tahun),Analisis dibatasi Jan–Jun 2017,6.0
+Nilai belanja 0,Dihapus,5247.0
+Jumlah barang tidak wajar (BBM & misc),Tidak dipakai untuk analisis jumlah barang,6518.0
+Produk tidak ada di tabel produk,Diberi label TIDAK DIKETAHUI,2133.0
+Rumah tangga tanpa data demografi,Analisis demografi pakai subset,1594.0
+Status rumah kosong (demografi),Diisi 'Tidak Diketahui',233.0
+Status menikah kosong (demografi),Diisi 'Tidak Diketahui',137.0
+Kampanye tidak dibagikan acak,Bandingkan perubahan sebelum vs selama,
+Periode sebelum kampanye 8 tumpang tindih dengan kampanye lain,Uji ketahanan tanpa penerima kampanye lain,
+Satu rumah tangga menerima beberapa kampanye,Standard error cluster per rumah tangga,

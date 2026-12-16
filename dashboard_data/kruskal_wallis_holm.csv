@@ -1,0 +1,5 @@
+Faktor,p-value,Efek ε²,p-value (Holm),Kesimpulan setelah koreksi
+Pendapatan,1.0939770803489009e-07,0.041,4.3759083213956037e-07,Berbeda nyata
+Umur,0.001285411754335433,0.014,0.0038562352630062994,Berbeda nyata
+Ukuran keluarga,0.02452448754356407,0.009,0.04904897508712814,Berbeda nyata
+Punya anak,0.10660760953706677,0.002,0.10660760953706677,Tidak berbeda

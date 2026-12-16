@@ -1,0 +1,25 @@
+Uji,Pertanyaan,p-value,Kesimpulan
+Kolmogorov-Smirnov,Normalitas total belanja,2.8795225500326743e-70,Tidak normal -> pakai uji non-parametrik
+Wilcoxon,Belanja penerima kampanye 8: sebelum vs selama,0.6682209702012568,Tidak ada perubahan
+Mann-Whitney U,Perubahan belanja: penerima vs bukan penerima,0.6202765403085794,Tidak berbeda
+Chi-square,Jenis kampanye vs tukar kupon,2.3407335229961373e-10,Berhubungan
+Kruskal-Wallis,Total belanja menurut pendapatan,1.0939770803489009e-07,Berbeda nyata
+Kruskal-Wallis,Total belanja menurut umur,0.001285411754335433,Berbeda nyata
+Kruskal-Wallis,Total belanja menurut ukuran keluarga,0.02452448754356407,Berbeda nyata
+Kruskal-Wallis,Total belanja menurut punya anak,0.10660760953706677,Tidak berbeda
+Chi-square,Segmen vs pendapatan,0.4409430431146649,Tidak berhubungan
+Chi-square,Segmen vs komposisi keluarga,0.4619194704648397,Tidak berhubungan
+Chi-square,Segmen vs umur,0.366630798440279,Tidak berhubungan
+Chi-square,Segmen vs punya anak,0.1182080371052867,Tidak berhubungan
+Lilliefors,Normalitas total belanja (koreksi uji KS),0.0009999999999998899,Tidak normal
+Ketahanan: Mann-Whitney U (median % perubahan),"Kampanye 8 - A. Semua rumah tangga, perubahan dalam %",0.010523287137942738,Penerima naik lebih besar
+Ketahanan: ANCOVA (disamakan belanja awal),Kampanye 8 - B. Disamakan belanja sebelum kampanye,1.4079945456604277e-11,Penerima naik lebih besar
+Ketahanan: Mann-Whitney U (median % perubahan),Kampanye 8 - C. Tanpa penerima kampanye lain,0.006082163916295607,Penerima naik lebih besar
+Ketahanan: ANCOVA (disamakan belanja awal),Kampanye 8 - D. Uji plasebo (sebelum kampanye dimulai),6.536476917922266e-13,Selisih SUDAH ADA sebelum kampanye
+Ketahanan: Selisih ganda + bootstrap 1.000x,Kampanye 8 - E. Efek bersih kampanye (B - D),0.293,Tidak terbukti menaikkan belanja
+Logit (SE cluster),Tukar kupon: Type B vs Type A,2.2360105002671373e-08,Berbeda
+Logit (SE cluster),Tukar kupon: Type C vs Type A,0.009927682370392515,Berbeda
+Kruskal-Wallis (Holm),Total belanja menurut pendapatan,4.3759083213956037e-07,Berbeda nyata
+Kruskal-Wallis (Holm),Total belanja menurut umur,0.0038562352630062994,Berbeda nyata
+Kruskal-Wallis (Holm),Total belanja menurut ukuran keluarga,0.04904897508712814,Berbeda nyata
+Kruskal-Wallis (Holm),Total belanja menurut punya anak,0.10660760953706677,Tidak berbeda

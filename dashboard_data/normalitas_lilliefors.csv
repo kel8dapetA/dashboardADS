@@ -1,0 +1,7 @@
+Variabel,Bentuk,Statistik Lilliefors,p-value,Kesimpulan
+monetary,asli,0.183,0.0009999999999998899,Tidak normal
+monetary,log,0.068,0.0009999999999998899,Tidak normal
+frequency,asli,0.202,0.0009999999999998899,Tidak normal
+frequency,log,0.047,0.0009999999999998899,Tidak normal
+rata_keranjang,asli,0.122,0.0009999999999998899,Tidak normal
+rata_keranjang,log,0.021,0.01525202183638118,Tidak normal

@@ -1,0 +1,5 @@
+Faktor,Statistik H,p-value,Efek ε²,Kesimpulan
+Pendapatan,35.22,1.0939770803489009e-07,0.041,Berbeda nyata
+Umur,13.31,0.001285411754335433,0.014,Berbeda nyata
+Ukuran keluarga,11.19,0.02452448754356407,0.009,Berbeda nyata
+Punya anak,2.6,0.10660760953706677,0.002,Tidak berbeda

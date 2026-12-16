@@ -1,0 +1,7 @@
+Variabel,Bentuk,Statistik KS,p-value,Kesimpulan,Skewness
+monetary,asli,0.183,2.8795225500326743e-70,Tidak normal,2.38
+monetary,log,0.068,3.7212752224147293e-10,Tidak normal,-0.81
+frequency,asli,0.202,9.688537583755066e-86,Tidak normal,3.74
+frequency,log,0.047,4.0913873589892577e-05,Tidak normal,-0.21
+rata_keranjang,asli,0.122,2.6248649741819258e-31,Tidak normal,2.16
+rata_keranjang,log,0.021,0.24245219464676682,Normal,-0.19

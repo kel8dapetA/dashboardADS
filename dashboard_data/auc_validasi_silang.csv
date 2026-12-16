@@ -1,0 +1,4 @@
+Model,AUC validasi silang,Simpangan baku
+Lengkap (perilaku + demografi),0.7083735312306741,0.03036310612787126
+Demografi saja,0.5972833779976636,0.06647990599019012
+Perilaku belanja saja,0.7056201470487186,0.035004372011709764

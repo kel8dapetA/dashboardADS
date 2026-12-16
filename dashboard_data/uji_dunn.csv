@@ -1,0 +1,20 @@
+Faktor,Kelompok A,Kelompok B,"p-value (Bonferroni, 2 desimal)",Kesimpulan
+Pendapatan,1 Rendah (<35K),2 Menengah Bawah (35-74K),0.41,Tidak berbeda
+Pendapatan,1 Rendah (<35K),3 Menengah Atas (75-124K),0.05,Tidak berbeda
+Pendapatan,1 Rendah (<35K),4 Tinggi (125K+),0.0,Berbeda nyata
+Pendapatan,2 Menengah Bawah (35-74K),3 Menengah Atas (75-124K),1.0,Tidak berbeda
+Pendapatan,2 Menengah Bawah (35-74K),4 Tinggi (125K+),0.0,Berbeda nyata
+Pendapatan,3 Menengah Atas (75-124K),4 Tinggi (125K+),0.01,Berbeda nyata
+Umur,1 Muda (19-34),2 Dewasa (35-54),0.34,Tidak berbeda
+Umur,1 Muda (19-34),3 Senior (55+),0.17,Tidak berbeda
+Umur,2 Dewasa (35-54),3 Senior (55+),0.0,Berbeda nyata
+Ukuran keluarga,1 orang,2 orang,0.53,Tidak berbeda
+Ukuran keluarga,1 orang,3 orang,0.36,Tidak berbeda
+Ukuran keluarga,1 orang,4 orang,0.05,Tidak berbeda
+Ukuran keluarga,1 orang,5+ orang,0.89,Tidak berbeda
+Ukuran keluarga,2 orang,3 orang,1.0,Tidak berbeda
+Ukuran keluarga,2 orang,4 orang,0.75,Tidak berbeda
+Ukuran keluarga,2 orang,5+ orang,1.0,Tidak berbeda
+Ukuran keluarga,3 orang,4 orang,1.0,Tidak berbeda
+Ukuran keluarga,3 orang,5+ orang,1.0,Tidak berbeda
+Ukuran keluarga,4 orang,5+ orang,1.0,Tidak berbeda
