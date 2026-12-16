@@ -13,7 +13,7 @@ Nama ini hanya nama dashboard; dataset tidak menyebut nama tokonya (data ritel A
 
 Nama kelompok dan anggota diatur di satu tempat di `app.py`: variabel `KELOMPOK` dan `ANGGOTA` (bagian 2).
 
-Isi, grafik, angka, dan warna sama dengan versi 1. Yang berubah adalah **cara berpindah halaman**:
+Isi dan angka sama dengan versi 1. Yang berubah adalah **cara berpindah halaman** dan **tampilannya** (lihat bagian *Tampilan baru*):
 
 | Bagian | Versi 1 | Versi 2 |
 |---|---|---|
@@ -22,6 +22,17 @@ Isi, grafik, angka, dan warna sama dengan versi 1. Yang berubah adalah **cara be
 | Kamus & unduh CSV | di sidebar | tombol **📖 Kamus istilah** dan **⬇ Unduh data (CSV)** di samping tombol Saring |
 | Judul toko | etalase di semua halaman | **app bar** ringkas + pita promo di semua halaman; etalase bertenda hanya di Pintu Masuk |
 | Pintu Masuk | ringkasan | ringkasan + **8 ubin lorong** dengan tombol "Masuk lorong" |
+
+## Tampilan baru (revisi desain)
+
+| Bagian | Isi |
+|---|---|
+| Warna | 5 tingkat hijau (**Hutan** `#142620`, **Daun** `#1F5240`, **Lumut** `#5E9A7E`, **Mint** `#B4DCC7`, **Embun** `#DFF2E7`) + krem **Gandum** `#F6EED6`. Hal terpenting di tiap grafik diberi warna Daun (hijau tua), sisanya Mint. |
+| Font | **Plus Jakarta Sans** (judul & angka), **DM Sans** (teks), IBM Plex Mono (struk & pita promo) |
+| Kartu | putih, sudut membulat, bayangan lembut, sedikit terangkat saat disentuh kursor |
+| Grafik | dibuat sendiri dengan HTML + CSS + JavaScript (tanpa Plotly): tumbuh saat dibuka, **tooltip** saat kursor diarahkan, **klik** untuk keterangan (yang lain meredup), tombol **putar ulang**, tombol **ganti tampilan** (Kunjungan/Persentase), donat interaktif, garis yang tergambar dari kiri |
+
+Karena tidak memakai Plotly lagi, `requirements.txt` cukup berisi streamlit, pandas, dan numpy.
 
 ## Deploy
 Sama seperti versi 1: unggah `app.py`, `requirements.txt`, folder `dashboard_data/`, dan `.streamlit/` ke GitHub,
@@ -60,15 +71,14 @@ Konsepnya seperti **berjalan di dalam supermarket**:
 
 **Grafik bergerak & bisa diklik:**
 - Grafik batang **tumbuh dari nol** dan grafik garis **tergambar dari kiri** saat halaman dibuka.
-  Setiap grafik punya tombol **▶ putar ulang** di kanan atas.
-- **Klik batang hari** (Lorong 2) → muncul grafik jam ramai untuk hari itu.
-- **Klik batang segmen** (Lorong 3) → muncul kartu profil dan strategi segmen.
-- **Klik pasangan produk** (Lorong 6) → muncul penjelasan dalam bahasa sehari-hari.
-- Klik dua kali di grafik untuk membatalkan pilihan.
-- Grafik bergerak memuat Plotly.js dari `cdn.plot.ly` di browser pengguna.
+  Setiap grafik punya tombol **↻ putar ulang** di kanan atas.
+- **Arahkan kursor** ke batang, titik, atau kotak untuk melihat angkanya.
+- **Klik batang** untuk membaca keterangannya di panel bawah grafik (batang lain meredup). Klik lagi untuk membatalkan.
+- **Klik batang segmen** → profil dan strategi segmen. **Klik pasangan produk** (Lorong 6) → penjelasan dalam bahasa sehari-hari.
+- Lorong 2: pilih hari di tombol **Lihat jam ramai untuk** untuk melihat jam ramai hari itu.
 
 **Bagian yang bergerak:** ban berjalan kasir berisi barang belanjaan, pita promo berjalan,
-papan lorong yang bergoyang pelan, label harga yang "jatuh" ke rak, struk yang tercetak,
+papan lorong yang bergoyang pelan, angka yang berjalan dari nol, struk yang tercetak,
 dan gunting di kupon aksi. Semua animasi otomatis mati jika perangkat pengguna
 mengaktifkan mode "kurangi gerakan".
 
@@ -115,7 +125,7 @@ Repository dan aplikasi Streamlit yang sudah ada **tidak perlu dibuat ulang**:
 ```python
 !unzip -q -o dashboard_toko_kita.zip -d /content
 %cd /content/dashboard_toko_kita
-!pip install -q streamlit==1.45.1 plotly==5.24.1
+!pip install -q streamlit==1.45.1
 !streamlit run app.py --server.port 8501 &>/content/log.txt &
 !wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -O cf && chmod +x cf
 !./cf tunnel --url http://localhost:8501 --no-autoupdate
