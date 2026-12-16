@@ -7,7 +7,7 @@ primaryColor = "#2E8B57"              # hijau segar: tombol, slider, tag filter
 backgroundColor = "#EEF5EF"           # hijau sangat muda: latar halaman
 secondaryBackgroundColor = "#DDEBE0"  # kotak input dan header tabel
 textColor = "#17352A"                 # hijau tua kehitaman: teks utama
-font = "sans serif"
+font = "Poppins Semibold"
 
 [server]
 headless = true
