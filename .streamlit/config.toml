@@ -1,13 +1,13 @@
-# ===== Tema dasar dashboard (nuansa supermarket hijau) =====
-# Warna grafik, label rak, dan struk diatur di bagian "PALET WARNA" di app.py.
+# ===== Tema dasar dashboard Data Corridor =====
+# Warna grafik, kartu, dan struk diatur di bagian "PALET WARNA" di app.py.
 
 [theme]
 base = "light"
-primaryColor = "#2E8B57"              # hijau segar: tombol, slider, tag filter
-backgroundColor = "#EEF5EF"           # hijau sangat muda: latar halaman
-secondaryBackgroundColor = "#DDEBE0"  # kotak input dan header tabel
-textColor = "#17352A"                 # hijau tua kehitaman: teks utama
-font = "Poppins Semibold"
+primaryColor = "#1F5240"              # Daun: tombol, slider, tag filter
+backgroundColor = "#F3F8F5"           # latar halaman
+secondaryBackgroundColor = "#DFF2E7"  # Embun: kotak input dan header tabel
+textColor = "#142620"                 # Hutan: teks utama
+font = "sans serif"
 
 [server]
 headless = true
